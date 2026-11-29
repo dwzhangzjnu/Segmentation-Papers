@@ -731,6 +731,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "Attack-Inference Aligned Universal Adversarial Attacks on Video Object Segmentation." NeurIPS (2026).
   [[paper](https://arxiv.org/abs/2611.32658)] [[code](https://github.com/FudanCVL/AUV)]
 
+- **CLEAR:** Tianlu Zhang, Guiguang Ding, Jungong Han.
+   "Beyond [SEG] Tokens: Training-Free Video Reasoning Segmentation via Counterfactual Inference and Contrastive Concept." NeurIPS (2026).
+  [[paper](https://openreview.net/forum?id=COCvlkVmrv)]  
+
 - **FaVOS:** Jihwan Hong, Woohyeon Park, Jaeik Kim, Jaeyoung Do.
    "When Predicting Nothing Beats SAM 3: Revisiting Evaluation in Video Object Segmentation." NeurIPS E&D (2026).
   [[paper](https://arxiv.org/abs/2610.02946)] [[code](https://aidaslab.github.io/FaVOS/)]
@@ -809,6 +813,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **MIE-SAM:** Ze Li, Ying Ying Zhang, Shuai Zhang, Zhi Peng Wang.
    "Multi-modal interaction enhanced segment anything model (MIE-SAM) for RGB-T salient object detection." NN (2027).
   [[paper](https://www.sciencedirect.com/science/article/pii/S0893608026010439)] [[code](https://github.com/Aazzz66/MIESAM)]
+
+- **THNet:** Xianyu Lu, Qiming Mai, Weixiong Wang, Haitao Chen.
+   "THNet: Transformer-driven hierarchical feature perception network for UAV-based unregistered RGB-T image salient object detection." NN (2027).
+  [[paper](https://www.sciencedirect.com/science/article/pii/S0893608026013997)]
 
 - **UCMNet:** Tong Zhu, Yingle Fan.
    "UCMNet: Dual spatial reliability-and-compalementarity modeling for RGB-D salient object detection." ASOC (2027).
