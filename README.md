@@ -853,6 +853,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "When Depth Hurts: Reliability-Aware Geometry Distillation for Depth-Free RGB-D Salient Object Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2609.03378)] [[code]( )]
 
+- **FMRR:** Haifa Zhang, Yijing Wang, Zhiqiang Zuo.
+   "Interference-Aware Frequency-Domain Fusion for Multi-Modal Saliency Detection." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2611.37120)] [[code]( )]
+
 - **RCSR:** Yuan Xiang, Matteo Rossi, Yingzhou Chen.
    "Rank-Consistent Set Reasoning for Co-Salient Object Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2609.13706)] [[code]( )]
