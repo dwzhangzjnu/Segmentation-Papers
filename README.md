@@ -767,6 +767,14 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "ReVEAL: Eliciting Role-Aware Latent Visual Evidence from MLLMs for Reasoning Video Object Segmentation." arXiv (2026).
   [[paper](https://arxiv.org/abs/2610.41257)] [[code](https://github.com/Lexarymade/ReVEAL)]
 
+- **VIGIL:** Valay Bundele, Susmit Agrawal, Mehran Hosseinzadeh, Hendrik P. A. Lensch.
+   "Evidence-Driven Failure Diagnosis and Recovery for Video Object Segmentation." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2611.38601)] [[code](https://valaybundele.github.io/VIGIL/)]
+
+- **SGG:** Fu Rong, Fengyuan Liu, Meng Lan, Cong Yang, Qian Zhang, Lefei Zhang.
+   "SGG: Semantically Grounded Generation for Referring Video Object Segmentation." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2611.40670)] [[code]( )]
+
 - **MoVISA:** Ruining Zhao, Ho Kei Cheng, Alexander G Schwing.
    "MoVISA: Multi-Token Reasoning for Video Object Segmentation." arXiv (2026).
   [[paper](https://arxiv.org/abs/2609.28956)] [[code]( )]
@@ -1105,6 +1113,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **MVF:** Fangfang Liang, Lijuan Duan, Wei Ma, Bo Liu, Guanghui Zhang.
    "MVF: Multimodal Variational Fusion for RGB-D Salient Object Detection." ESWA (2026).
   [[paper](https://www.sciencedirect.com/science/article/pii/S0957417426038716)] [[code](https://github.com/LCVISLAB/MVF)]
+
+- **DRMI:** Shengxia Gao, Weiyi Wei, Yongxin Shi, Zhou Huang.
+   "Depth Reliability-aware Cross-modal Learning with Mutual Information Constraint for RGB-D Salient Object Detection." ESWA (2026).
+  [[paper](https://www.sciencedirect.com/science/article/pii/S0957417426041722)] [[code]( )]
 
 - **DEGFNet:** Hegui Zhu, Hongrui Tian, Ziyang Zhang.
    "Dual-stage enhancement and coarse-fine gating fusion for RGB-D salient object detection." ESWA (2026).
