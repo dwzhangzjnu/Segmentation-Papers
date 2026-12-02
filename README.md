@@ -101,9 +101,17 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.26603)] [[code](https://apple-aiml-research.github.io/ml-depth-pro-2/)]
 
+- **MARS:** Yufei Deng, Youmin Zhang, Junchao Yuan, Chenyang Fu, Yuchen Wan, Rong Xiao, Fabio Tosi, Matteo Poggi.
+   "MARS: Segment Anything via Correspondence Matching." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.02457)] [[code](https://dyfffffer.github.io/mars/)]
+
 - **FoRIS:** Ming Hu, Jianfu Yin, Mingyu Dou, Miaomiao Zhang, Yao Wang, Cong Hu, Bingliang Hu, Quan Wang.
    "FoRIS: Progressive Foreground Refinement for Training-Free In-Context Segmentation." arXiv (2026).
   [[paper](https://arxiv.org/abs/2609.03384)] [[code](https://github.com/Xi-Mu-Yu/FoRIS)]
+
+- **FlexICS:** Duc T. Nguyen, Tien-Dat Tran, Huy-Hieu Pham, Kok-Seng Wong.
+   "FlexICS: A Flexible Visual Prompting Framework for Training-Free In-Context Segmentation with DINOv3." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.01469)] [[code]( )]
 
 - **SegPFN:** Jiajian Ma, Yihao Qiao, Ke Chen, Kaiyue Feng, Wushuang Rui, Abhishek Jha, Aarti Darji, Yiqiu Shen.
    "SegPFN: Training-Free In-Context Segmentation with Tabular Prior-Data Fitted Networks." arXiv (2026).
@@ -116,6 +124,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **Diffuse2Seg:** Christoph HÃ¼mmer, Joachim Sicking, Fabian HÃ¼ger, Hanno Gottschalk.
    "Diffuse2Seg: Diffusion Models Can Segment Anything Without Supervision." arXiv (2026).
   [[paper](https://arxiv.org/abs/2609.06491)] [[code]( )]
+
+- **SAM1K:** Kaining Ying, Henghui Ding.
+   "Tracking over a Thousand Objects with Frozen SAM." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.01656)] [[code](https://github.com/FudanCVL/SAM1K)]
 
 - **SAM24VSS:** Syed Ariff Syed Hesham, Yun Liu, Guolei Sun, Jing Yang, Henghui Ding, Xue Geng, Xudong Jiang .
    "Evaluating SAM2 for Video Semantic Segmentation." MIR (2026).
@@ -891,7 +903,7 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 
 - **UMFNet:** Mianzhao Wang, Fan Shi, Xu Cheng, Chen Jia, Shengyong Chen.
    "Uncertainty-Aware Modality Fusion for Unaligned RGB-T Salient Object Detection." CVPR (2026).
-  [[paper](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Uncertainty-Aware_Modality_Fusion_for_Unaligned_RGB-T_Salient_Object_Detection_CVPR_2026_paper.html)] [[code]( )]
+  [[arXiv](https://arxiv.org/abs/2612.00898)] [[paper](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Uncertainty-Aware_Modality_Fusion_for_Unaligned_RGB-T_Salient_Object_Detection_CVPR_2026_paper.html)] [[code](https://arxiv.org/abs/2612.00898)]
   
 - **TF-SSD:** Zhijin He, Shuo Jin, Siyue Yu, Shuwei Wu, Bingfeng Zhang, Li Yu, Jimin Xiao.
    "TF-SSD: A Strong Pipeline via Synergic Mask Filter for Training-free Co-salient Object Detection." CVPR (2026).
@@ -1483,7 +1495,11 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **COP:** Pancheng Zhao, Deng-Ping Fan, Shupeng Cheng, Salman Khan, Fahad Khan, David Clifton, Peng Xu, Jufeng Yang.
    "Deep Learning in Concealed Dense Prediction." ACM Computing Surveys (2026).
   [[paper](https://dl.acm.org/doi/10.1145/3820770)] [[code](https://github.com/PanchengZhao/Concealed-Dense-Prediction)]
-  
+
+- **CAMotion:** Siyuan Yao, Hao Sun, Ruiqi Yu, Xiwei Jiang, Wenqi Ren, Xiaochun Cao.
+   "CAMotion: A High-Quality Benchmark for Camouflaged Moving Object Detection in the Wild." IJCV (2026).
+  [[paper](https://arxiv.org/abs/2604.08287)] [[code](https://www.camotion.focuslab.net.cn/)]
+
 - **OVCIS:** Tuan-Anh Vu, Duc Thanh Nguyen, Qing Guo, Nhat Chung, Binh-Son Hua, Ivor W. Tsang, Sai-Kit Yeung.
    "Catch Me If You Can Describe Me: Open-Vocabulary Camouflaged Instance Segmentation with Diffusion." IJCV (2026).
   [[paper](https://arxiv.org/abs/2312.17505)] [[code]( )]
