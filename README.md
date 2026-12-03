@@ -993,6 +993,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "TriFuse: Revisiting Visible-Thermal-Depth Salient Object Detection through an Unbiased Quality Lens." TCSVT (2026).
   [[paper](https://ieeexplore.ieee.org/document/11775817)] [[code](https://github.com/FisherYuuri/TriFuse)]
 
+- **UGNet:**  Huizhi Wang; Feng Shao; Hangwei Chen; Xiongli Chai; Zhiyi Mo; Qiuping Jiang. 
+   "UGNet: A Unified Generative Network for RGB-D, RGB-T and V-D-T Salient Object Detection." TCSVT (2026).
+  [[paper](https://ieeexplore.ieee.org/document/11816160)] [[code]( )]
+
 - **RSONet:**  Bin Wan; Runmin Cong; Xiaofei Zhou; Hao Fang; Chengtao Lv; Sam Kwong. 
    "RSONet: Region-Guided Selective Optimization Network for RGB-T Salient Object Detection." TCSVT (2026).
   [[paper](https://ieeexplore.ieee.org/document/11428245)] [[code]( )]
