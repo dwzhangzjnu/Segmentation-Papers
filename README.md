@@ -826,6 +826,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 
 ### 2027
 
+- **FMINet:** Guanqun Ding, Ziyi Chen, Weide Liu, Yuming Fang, Zizhi Huang.
+   "FMINet: Frequency decoupled cross-modal interaction network for RGB-D salient object detection." PR (2027).
+  [[paper](https://www.sciencedirect.com/science/article/pii/S003132032602368X)]
+
 - **LAANet:** Anzhi Wang, Jintao Wu, Yun Liu.
    "Lightweight attention-aware fusion network based on state-space model for V-D-T salient object detection." NN (2027).
   [[paper](https://www.sciencedirect.com/science/article/pii/S089360802601035X)] [[code](https://github.com/GZNU-WJT/LAANet)]
