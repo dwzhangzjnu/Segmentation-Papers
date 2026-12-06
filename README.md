@@ -2025,6 +2025,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "SegDINO: Introducing Multi-Scale Structure into DINO for Efficient Medical Image Segmentation." MICCAI (2026).
   [[paper](https://arxiv.org/abs/2606.17972)] [[code](https://github.com/script-Yang/segdino_v2)]
 
+- **SD-SAM:** Haoran Yang, Jiachuan Hou, Pu Huang, Jianlei Liu.
+   "SD-SAM: Synergizing SAM and DINOv3 for Parameter-Efficient Polyp Segmentation and a Challenging Benchmark Dataset." MICCAI (2026).
+  [[paper](https://link.springer.com/chapter/10.1007/978-3-032-38233-7_43)] [[code](https://github.com/xxxy0523/SD-SAM)]
+
 - **DD-CMD:** Md Maklachur Rahman, Tracy Hammond.
    "Dual-Domain Cross-Modal Decoding for Clinical Text-Guided Medical Image Segmentation." MICCAI (2026).
   [[paper](https://arxiv.org/abs/2608.11335)] [[code](https://github.com/maklachur/DD-CMD)]
@@ -2044,6 +2048,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **UniPro:** Bangwei Guo, Yunhe Gao, Meng Ye, Yang Zhou, Difei Gu, Guoning Zhang, Leon Axel, Dimitris Metaxas.
    "UniPro: Unified Multi-Mode Medical Image Segmentation from 2D Images to 3D Volumes via Propagation." NeurIPS (2026).
   [[paper](https://arxiv.org/abs/2610.06938)] [[code](https://github.com/bangwayne/UniPro)]
+
+- **FST-SAM3:** Guanhao Wu, Guilian Chen, Huisi Wu, Jin Qin.
+   "FST-SAM3: Taming SAM 3 with Frequency-Spatio-Temporal Refinement for Video Polyp Segmentation." ECCV (2026).
+  [[paper](https://link.springer.com/chapter/10.1007/978-3-032-37032-7_13)] [[code](https://github.com/GavonW/FST-SAM3)]
 
 - **MSSA:** Lingrui Li, Nan Pu, Dong Zhao, Wenjing Li, Andrew P French, Zhun Zhong, Xin Chen.
    "Memory-Supported Synergistic Adaptation for Training-Free Test-Time Medical Image Segmentation." ECCV (2026).
@@ -2225,9 +2233,17 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "I-MedSAM: Implicit Medical Image Segmentation with Segment Anything." ECCV (2024).
   [[paper](https://arxiv.org/abs/2311.17081)] [[code](https://github.com/ucwxb/I-MedSAM)]
 
+- **VP-SAM:** Zhixue Fang, Yuzhi Liu, Huisi Wu, Jin Qin.
+   "VP-SAM: Taming Segment Anything Model for Video Polyp Segmentation via Disentanglement and Spatio-Temporal Side Network." ECCV (2024).
+  [[paper](https://link.springer.com/chapter/10.1007/978-3-031-73337-6_21)] [[code](https://github.com/zhixue-fang/VPSAM)]
+
 - **SAMUS:** Xian Lin, Yangyang Xiang, Li Yu, Zengqiang Yan.
    "Beyond Adapting SAM: Towards End-to-End Ultrasound Image Segmentation via Auto Prompting." MICCAI (2024).
   [[paper](https://arxiv.org/abs/2309.06824)] [[code](https://github.com/xianlin7/SAMUS)]
+
+- **TextPolyp:** Yiming Zhao, Yi Zhou, Yizhe Zhang, Ye Wu, Tao Zhou.
+   "TextPolyp: Point-Supervised Polyp Segmentation with Text Cues." MICCAI (2024).
+  [[paper](https://link.springer.com/chapter/10.1007/978-3-031-72120-5_66)] [[code](https://github.com/taozh2017/TextPolyp)]
 
 - **DeSAM:** Yifan Gao, Wei Xia, Dingdu Hu, Wenkui Wang, Xin Gao.
    "DeSAM: Decoupled Segment Anything Model for Generalizable Medical Image Segmentation." MICCAI (2024).
