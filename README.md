@@ -338,6 +338,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "SegCoI: Optimizing Training-Free Open-Vocabulary Segmentation for Categories of Interest." TCSVT (2026).
   [[paper](https://ieeexplore.ieee.org/document/11740658)] [[code](https://github.com/wedsadddq/Seg-COI)]
 
+- **OV-Seg:** Jingzong Meng; Ying Zhang; Haopeng Zhang; Jie Hao; Cui-Hua Zhang; Jianqin Yin.
+   "OV-Seg: Open-Vocabulary Segmentation with Structured Semantic Descriptors and Hierarchical Token Compression." TCSVT (2026).
+  [[paper](https://ieeexplore.ieee.org/document/11827447)] [[code]( )]
+
 - **DSFM:** Chang Liu; Junbao Zhuo; Jihuai Zhao; Bochao Zou; Qiankun Liu; Jiansheng Chen; Qianchuan Zhao; Huimin Ma.
    "Weather-Aware Routing and Spectral-Adaptive Fusion for RGB-T Semantic Segmentation." TCSVT (2026).
   [[paper](https://ieeexplore.ieee.org/document/11672784)] [[code]( )]
@@ -754,6 +758,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **EMC:** Yiwen Jiang, Zhengtong Zhu, Ruixin Zhang, Jiaqing Fan.
    "Unlocking Motion in Expressions: Temporal Calibration for Referring Video Object Segmentation." ACM MM (2026).
   [[paper](https://arxiv.org/abs/2608.16332)] [[code](https://github.com/Jeven7/EMC)]
+
+- **HyperVOS:** Aoran Yang, Xinnan Shi, Minyu Li, Jiaqing Fan.
+   "HyperVOS: Video Object Segmentation via Hyperbolic Matching." ACM MM (2026).
+  [[paper](https://dl.acm.org/doi/10.1145/3767308.3835633)] [[code](https://github.com/RaRYoMe/HyperVOS)]
 
 - **PARSE-VOS:** Bingrui Zhao, Lin Yuanbo Wu, Xiangtian Fan, Ruyi He, Ximing Li.
    "Unleashing Hierarchical Reasoning: An LLM-Driven Framework for Training-Free Referring Video Object Segmentation." ACM MM (2026).
@@ -1592,6 +1600,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "Phantom-Insight: Adaptive Multi-cue Fusion for Video Camouflaged Object Detection with Multimodal LLM." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2509.06422)] [[code]( )]
   
+- **SAMTeacher:** Xinglin Han, Qing Zhang, Luyang Tian, Jiayun Wu.
+   "SAMTeacher: Student-Conditioned Online Pseudo-Label Regeneration for Weakly Supervised Camouflaged Object Detection." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.08905)] [[code]( )]
+
 - **LAD-COD:** Shangye Song, Tianzhi Zhu, Syed Ariff Syed Hesham, Xin He, Yun Liu.
    "LAD-COD: Language-Aligned Dense Perception for Camouflaged Object Detection." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2608.07941)] [[code]( )]
