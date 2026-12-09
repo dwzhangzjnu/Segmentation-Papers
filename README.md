@@ -844,7 +844,7 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 
 - **MIE-SAM:** Ze Li, Ying Ying Zhang, Shuai Zhang, Zhi Peng Wang.
    "Multi-modal interaction enhanced segment anything model (MIE-SAM) for RGB-T salient object detection." NN (2027).
-  [[paper](https://www.sciencedirect.com/science/article/pii/S0893608026010439)] [[code](https://github.com/Aazzz66/MIESAM)]
+  [[paper](https://www.sciencedirect.com/science/article/pii/S0893608026010439)] [[code](https://github.com/Aazzz66/MIE-SAM)]
 
 - **THNet:** Xianyu Lu, Qiming Mai, Weixiong Wang, Haitao Chen.
    "THNet: Transformer-driven hierarchical feature perception network for UAV-based unregistered RGB-T image salient object detection." NN (2027).
@@ -1203,7 +1203,11 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **UniSOD:** Kunpeng Wang; Zhengzheng Tu; Chenglong Li; Zhengyi Liu; Bin Luo.
    "Unified-Modal Salient Object Detection via Adaptive Prompt Learning." TCSVT (2025).
   [[paper](https://ieeexplore.ieee.org/document/11082344)] [[code](https://github.com/Angknpng/UniSOD)]
-  
+
+- **HyPSAM:** Ruichao Hou; Xingyuan Li; Tongwei Ren; Dongming Zhou; Gangshan Wu; Jinde Cao.
+   "HyPSAM: Hybrid Prompt-Driven Segment Anything Model for RGB-Thermal Salient Object Detection." TCSVT (2025).
+  [[paper](https://ieeexplore.ieee.org/document/11177578)] [[code](https://github.com/milotic233/HyPSAM)]
+
 - **FreqSal:** Pengfei Lyu, Xiaosheng Yu, Pak-Hei Yeung, Chengdong Wu, Jagath C. Rajapakse.
    "Deep Fourier-Embedded Network for RGB and Thermal Salient Object Detection." TCSVT (2025).
   [[paper](https://ieeexplore.ieee.org/document/11230613)] [[code](https://github.com/JoshuaLPF/FreqSal)]
@@ -1306,14 +1310,14 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **LEAF-Mamba:** Lanhu Wu, Zilin Gao, Hao Fei, Mong-Li Lee, Wynne Hsu.
    "LEAF-Mamba: Local Emphatic and Adaptive Fusion State Space Model for RGB-D Salient Object Detection." ACM MM (2025).
   [[paper](https://arxiv.org/abs/2509.18683)] [[code]( )]
-  
+
 - **UMMSOD:** Chaojun Cen, Fei Li, Zhenbo Li. 
    "Unified Multi-modal Salient Object Detection via Frequency Prompt and Adapter Tuning." ICMR (2025).
   [[paper](https://dl.acm.org/doi/abs/10.1145/3731715.3733459)] [[code]( )]
   
 - **KAN-SAM:** Xingyuan Li, Ruichao Hou, Tongwei Ren, Gangshan Wu. 
    "KAN-SAM: Kolmogorov-Arnold Network Guided Segment Anything Model for RGB-T Salient Object Detection." ICME (2025).
-  [[paper](https://arxiv.org/abs/2504.05878)] [[code]( )]
+  [[paper](https://arxiv.org/abs/2504.05878)] [[code](https://github.com/milotic233/KAN-SAM)]
   
 - **SaliencyCLIP-SAM:** Ying Yuan, Yingying Zhang, Shuai Zhang, Hongjuan Wang.
    "SaliencyCLIP-SAM: Bridging Text and Image Towards Text-Driven Salient Object Detection." ICIG (2025).
