@@ -1532,6 +1532,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "Learning Compact Representations With an Information Bottleneck for Camouflaged Object Detection." TMM (2026).
   [[paper](https://ieeexplore.ieee.org/document/11207512)] [[code](https://github.com/ShuCvlab/CODIB)]
 
+- **CFCamo:** Suhang Li; Osamu Yoshie; Yuya Ieiri.
+   "CFCamo: A Counterfactual Detect-or-Abstain Framework for Camouflaged Object Detection." TMM (2026).
+  [[paper](https://ieeexplore.ieee.org/document/11831648)] [[code](https://github.com/suhang2000/CFCamo)]
+
 - **Fast-CamoDiff:** Tianyu Wang; Xinghua Xu; Changchong Sheng; Shaohua Qiu; Li Liu; Denghua Guo.
    "Fast Diffusion-Based Camouflaged Object Detection via Asynchronous Denoising and Linear Attention." TMM (2026).
   [[paper](https://ieeexplore.ieee.org/document/11417251)] [[code]( )]
@@ -2136,6 +2140,14 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **MedVL-SAM2:** Yang Xing, Jiong Wu, Savas Ozdemir, Ying Zhang, Yang Yang, Wei Shao, Kuang Gong.
    "MedVL-SAM2: A unified 3D medical vision-language model for multimodal reasoning and prompt-driven segmentation." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2601.09879)] [[code](https://github.com/astlian9/MedVL-SAM2)]
+
+- **SAM2-SGP:** Yang Xing, Jiong Wu, Yuheng Bu, Kuang Gong.
+   "SAM2-SGP: Enhancing SAM2 for Medical Image Segmentation via Support-Set Guided Prompting." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2506.19658)] [[code](https://github.com/astlian9/SAM_Support)]
+
+- **GroupMedSAM:** Anghong Du, Nay Aung, Theodoros N. Arvanitis, Colin Watts, Jonathan N. Townend, Richard P. Steeds, Joao A. C. Lima, Steffen E. Petersen, Alastair K. Denniston, Alejandro F. Frangi, Le Zhang.
+   "GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.14050)] [[code](https://github.com/AnghongDu/GroupMedSAM)]
 
 - **OB-SAM:** Guilin Guan.
    "One-shot is Enough: Boosting SAM for Medical Image Segmentation through Structured Information Modeling." ArXiv (2026).
