@@ -791,6 +791,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "Evidence-Driven Failure Diagnosis and Recovery for Video Object Segmentation." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.38601)] [[code](https://valaybundele.github.io/VIGIL/)]
 
+- **AMaSa2VA:** Jingfeng Gou, Zhengyuan Cao, Chengrui Lu, Jisheng Dang, Bimei Wang, Hong Peng, Jingwen Zhao, Bin Hu, Qi Tian, Tat-Seng Chua.
+   "Adaptive Memory-Augmented Large Multimodal Model for Unified Video Segmentation and Understanding." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.16148)] [[code](https://github.com/18180000/AMaSa2VA)]
+
 - **SGG:** Fu Rong, Fengyuan Liu, Meng Lan, Cong Yang, Qian Zhang, Lefei Zhang.
    "SGG: Semantically Grounded Generation for Referring Video Object Segmentation." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.40670)] [[code]( )]
