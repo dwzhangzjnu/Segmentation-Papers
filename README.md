@@ -239,13 +239,13 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 
 ### 2027
 
-- **ATLAS:** Hamidreza Dastmalchi, Ali Cheraghian, Aijun An, Abdelwahed Khamis, Lars Petersson.
-   "ATLAS: Learning to Adapt LVLM Attention for Reasoning Video Segmentation." WACV (2027).
-  [[paper](https://arxiv.org/abs/2610.24783)] [[code](https://hamidreza-136.github.io/atlas/)]
-
 - **DA-CoT:** Chanseul Cho, Jaesung Jun, Dongheon Lee, Youngmin Ro.
    "Attention Maps Know When to Think: Training-Free Difficulty-Aware Chain-of-Thought for Reasoning Segmentation." WACV (2027).
   [[paper](https://arxiv.org/abs/2610.41618)] [[code](https://github.com/chanseul01/DA-CoT)]
+
+- **ATLAS:** Hamidreza Dastmalchi, Ali Cheraghian, Aijun An, Abdelwahed Khamis, Lars Petersson.
+   "ATLAS: Learning to Adapt LVLM Attention for Reasoning Video Segmentation." WACV (2027).
+  [[paper](https://arxiv.org/abs/2610.24783)] [[code](https://hamidreza-136.github.io/atlas/)]
 
 - **TCoVP:** Junwei Wen, Deshui Miao, Guangming Lu, Ming-Hsuan Yang, Xin Li, Wenjie Pei.
    "Think Visually Across Space and Time: Grounded Reasoning for Video Segmentation." ArXiv (2026).
@@ -448,7 +448,8 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **Sa2VA:** Haobo Yuan, Xiangtai Li, Tao Zhang, Yueyi Sun, Zilong Huang, Shilin Xu, Shunping Ji, Yunhai Tong, Lu Qi, Jiashi Feng, Ming-Hsuan Yang.
    "Sa2VA: Marrying SAM2 with LLaVA for Dense Grounded Understanding of Images and Videos." arXiv (2025).
   [[paper](https://arxiv.org/abs/2501.04001)] [[code](https://github.com/bytedance/Sa2VA)]
-  
+
+
 ### 2024
 
 - **GLaMM:** Hanoona Rasheed, Muhammad Maaz, Sahal Shaji Mullappilly, Abdelrahman Shaker, Salman Khan, Hisham Cholakkal, Rao M. Anwer, Erix Xing, Ming-Hsuan Yang, Fahad S. Khan.
@@ -754,6 +755,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **FaVOS:** Jihwan Hong, Woohyeon Park, Jaeik Kim, Jaeyoung Do.
    "When Predicting Nothing Beats SAM 3: Revisiting Evaluation in Video Object Segmentation." NeurIPS E&D (2026).
   [[paper](https://arxiv.org/abs/2610.02946)] [[code](https://aidaslab.github.io/FaVOS/)]
+
+- **QST-SAM:** Xin Liu, Weijia Li, Tao Chen, Hongsong Wang, Guo-Sen Xie, Caifeng Shan & Fang Zhao.
+   "QST-SAM: Leveraging Cross-Modal Instructions for Few-Shot Referring Video Object Segmentation." ECCV (2026).
+  [[paper](https://link.springer.com/chapter/10.1007/978-3-032-37372-4_9)] [[code]( )]
 
 - **EMC:** Yiwen Jiang, Zhengtong Zhu, Ruixin Zhang, Jiaqing Fan.
    "Unlocking Motion in Expressions: Temporal Calibration for Referring Video Object Segmentation." ACM MM (2026).
@@ -1615,6 +1620,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **SAMTeacher:** Xinglin Han, Qing Zhang, Luyang Tian, Jiayun Wu.
    "SAMTeacher: Student-Conditioned Online Pseudo-Label Regeneration for Weakly Supervised Camouflaged Object Detection." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2612.08905)] [[code]( )]
+
+- **CamoPoint:** Yanfeng Liu, Qiwei Ma, Quanlin Chen, Xichuan Zhang, Ke Yang, Puhong Duan, Xudong Kang.
+   "CamoPoint: Learning Mask-Aware Corrective Point Prompting for Camouflaged Object Detection." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.18055)] [[code]( )]
 
 - **LAD-COD:** Shangye Song, Tianzhi Zhu, Syed Ariff Syed Hesham, Xin He, Yun Liu.
    "LAD-COD: Language-Aligned Dense Perception for Camouflaged Object Detection." ArXiv (2026).
