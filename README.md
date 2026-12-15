@@ -239,6 +239,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 
 ### 2027
 
+- **FER-Seg:** Shoulong Liu, Weiqing Min, Guorui Sheng, Shuqiang Jiang.
+   "Functional Evidence Routing for Retrieval-Augmented Open-Vocabulary Segmentation." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.21705)] [[code](https://github.com/LTaiQin/FER-Seg)]
+
 - **DA-CoT:** Chanseul Cho, Jaesung Jun, Dongheon Lee, Youngmin Ro.
    "Attention Maps Know When to Think: Training-Free Difficulty-Aware Chain-of-Thought for Reasoning Segmentation." WACV (2027).
   [[paper](https://arxiv.org/abs/2610.41618)] [[code](https://github.com/chanseul01/DA-CoT)]
@@ -349,6 +353,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **SegRAG:** Abderrahmene Boudiaf, Irfan Hussain, Sajid Javed.
    "SegRAG: Retrieval Augmented Spatial Prompting for Open Vocabulary Semantic Segmentation." IPM (2026).
   [[paper](https://arxiv.org/abs/2605.17630)] [[code](https://github.com/boudiafA/SegRAG)]
+
+- **CoCo-SAM3:** Yanhui Chen, Baoyao Yang, Siqi Liu, Jingchao Wang.
+   "CoCo-SAM3: Harnessing Concept Conflict in Open-Vocabulary Semantic Segmentation." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2604.19648)] [[code](https://github.com/BaoyaoGroup/CoCo-SAM3)]
 
 - **EmergeFuse:** Zehao Gao, Jie Feng, Wenda Zhao, Junpeng Zhang, Ronghua Shang, Weisheng Dong.
    "Fuse to Recognize the Unseen: Class-Relative Infrared-Visible Fusion for Open-Vocabulary Semantic Segmentation." arXiv (2026).
@@ -518,6 +526,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **BiRefNet-V2:** Peng Zheng, Deng-Ping Fan, Binglu Wang, Nicu Sebe.
    "BiRefNet-V2: Rethinking Bilateral Reference for High-Resolution Dichotomous Image Segmentation." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.11272)] [[code](https://github.com/ZhengPeng7/BiRefNet-V2)]
+
+- **MAD:** Zhuo Dong, Chenxu Zhang, Lei Zhang.
+   "Mask First, Attribute Second: Training-free Joint Salient and Camouflaged Object Detection." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.19573)] [[code]( )]
 
 - **SegDis:** Dingning Luo, Shuo Dou, Tong Jiang, Xianfeng Li.
    "SegDis: Foreground Segmentation Followed by Type Discrimination for Salient and Camouflaged Object Detection." arXiv (2026).
@@ -843,6 +855,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 
 ### 2027
 
+- **SaliLLM/FOCUS:** Wenzhuo Zhao, Xiuzhi Li, Zhongkuan Mao, Ronghao Xian, Yao Jiang, Zhao Gao, Keren Fu, Qijun Zhao, Jian Cheng.
+   "Is It Time for the Renaissance of Salient Object Detection in the Era of MLLMs?." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2607.29222)] [[code](https://github.com/wz-zhao/MLLM-SOD)]
+
 - **FMINet:** Guanqun Ding, Ziyi Chen, Weide Liu, Yuming Fang, Zizhi Huang.
    "FMINet: Frequency decoupled cross-modal interaction network for RGB-D salient object detection." PR (2027).
   [[paper](https://www.sciencedirect.com/science/article/pii/S003132032602368X)]
@@ -870,10 +886,14 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "S3AM: A Single-Stream SAM with Reliability-Calibrated Frequency Adapter for Multi-modal Salient Object Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2608.17475)] [[code](https://github.com/xuboyue1999/SSSAM)]
 
+- **DISCNet:** Lin Hong, Chenhui Wang, Linan Deng, Yuning Cui, Yu Zhang, Xin Wang, Bojian Zhang, Xingchen Yang, Fumin Zhang.
+   "Discrepancy-Informed Structural Coordination for Underwater Salient Object Detection." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2605.15535)] [[code](https://github.com/LinHong-HIT/DISCNet)]
+
 - **DCGNet:** Hua Li, Yongjie Weng, Yutong Li, Zhiyuan Li, Runmin Cong, Sam Kwong.
    "Rethinking Conditional Generation for Underwater Salient Object Detection." arXiv (2026).
   [[paper](https://arxiv.org/abs/2607.01825)] [[code]( )]
-  
+
 - **OC-SOD:** Fuxi Zhang, Yifan Wang, Hengrun Zhao, Zhuohan Sun, Changxing Xia, Lijun Wang, Huchuan Lu, Yangrui Shao, Chen Yang, Long Teng.
    "Revisiting Salient Object Detection from an Observer-Centric Perspective." arXiv (2026).
   [[paper](https://arxiv.org/abs/2602.06369)] [[code](https://github.com/Dustzx/OC_SOD)]
@@ -881,10 +901,6 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **Samba+:** Wenzhuo Zhao, Keren Fu, Jiahao He, Xiaohong Liu, Qijun Zhao, Guangtao Zhai.
    "Samba+: General and Accurate Salient Object Detection via A More Unified Mamba-based Framework." arXiv (2026).
   [[paper](https://arxiv.org/abs/2602.01593)] [[code](https://github.com/Jia-hao999/Samba)]
-
-- **FOCUS:** Wenzhuo Zhao, Xiuzhi Li, Zhongkuan Mao, Ronghao Xian, Yao Jiang, Zhao Gao, Keren Fu, Qijun Zhao, Jian Cheng.
-   "Is It Time for the Renaissance of Salient Object Detection in the Era of MLLMs?." arXiv (2026).
-  [[paper](https://arxiv.org/abs/2607.29222)] [[code]( )]
 
 - **MIMONet:** Zhaojian Yao, Wei Gao, Tiesong Zhao, Hui Yuan, Sam Kwong.
    "MIMONet: Multi-scale Input and Multi-scale Output Network for Salient Object Detection." arXiv (2026).
@@ -1386,7 +1402,11 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **VDT-2048:** Kechen Song; Jie Wang; Yanqi Bao; Liming Huang; Yunhui Yan. 
    "A Novel Visible-Depth-Thermal Image Dataset of Salient Object Detection for Robotic Visual Perception." TMECH (2023).
   [[paper](https://ieeexplore.ieee.org/document/9931143)] [[code](https://github.com/VDT-2048/VDT-Dataset)]
-  
+
+- **USOD10K/TC-USOD:** Lin Hong; Xin Wang; Gan Zhang; Ming Zhao. 
+   "USOD10K: A New Benchmark Dataset for Underwater Salient Object Detection." TIP (2023).
+  [[paper](https://ieeexplore.ieee.org/document/10102831)] [[code](https://github.com/LinHong-HIT/USOD10K)]
+
 - **CATNet:** Fuming Sun; Peng Ren; Bowen Yin; Fasheng Wang; Haojie Li. 
    "CATNet: A Cascaded and Aggregated Transformer Network for RGB-D Salient Object Detection." TMM (2023).
   [[paper](https://ieeexplore.ieee.org/document/10179145)] [[code]( )]
@@ -2019,6 +2039,13 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 [[Awesome-Medical-Dataset](https://github.com/openmedlab/Awesome-Medical-Dataset)]
 
 [[Awesome-U-Net](https://github.com/NITR098/Awesome-U-Net)]
+
+### 2027
+
+- **EviATTA:** Jiayi Chen, Yasmeen George, Winston Chong, Jianfei Cai.
+   "Enhancing Medical Segment Anything Models via Evidential Active Test-Time Adaptation." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2603.14666)] [[code](https://github.com/Jiayi-Chen-AU/EviATTA)]
+
 
 ### 2026
 
