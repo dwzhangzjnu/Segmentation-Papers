@@ -812,6 +812,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "Adaptive Memory-Augmented Large Multimodal Model for Unified Video Segmentation and Understanding." arXiv (2026).
   [[paper](https://arxiv.org/abs/2612.16148)] [[code](https://github.com/18180000/AMaSa2VA)]
 
+- **ReSight:** Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh, Sajjad Ghiasvand, Seyedarmin Azizi.
+   "ReSight: Agentic Tracking for Referring Video Object Segmentation." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.25148)] [[code]( )]
+
 - **SGG:** Fu Rong, Fengyuan Liu, Meng Lan, Cong Yang, Qian Zhang, Lefei Zhang.
    "SGG: Semantically Grounded Generation for Referring Video Object Segmentation." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.40670)] [[code]( )]
@@ -2041,6 +2045,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 [[Awesome-U-Net](https://github.com/NITR098/Awesome-U-Net)]
 
 ### 2027
+
+- **DHA-Net:** Jian Shi, Biren Xiao, Xiaopeng Dong, Junqin Bai, Pingping Zhang, Bo Zhang, Rui Xu, Haojie Li.
+   "Disentangling What and Where: Distributional Hyperbolic Alignment for Language-Guided Medical Image Segmentation." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.24295)] [[code](https://github.com/anaanaa/DHA-Net)]
 
 - **EviATTA:** Jiayi Chen, Yasmeen George, Winston Chong, Jianfei Cai.
    "Enhancing Medical Segment Anything Models via Evidential Active Test-Time Adaptation." AAAI (2027).
