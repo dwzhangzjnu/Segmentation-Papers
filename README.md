@@ -2097,6 +2097,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "SD-SAM: Synergizing SAM and DINOv3 for Parameter-Efficient Polyp Segmentation and a Challenging Benchmark Dataset." MICCAI (2026).
   [[paper](https://link.springer.com/chapter/10.1007/978-3-032-38233-7_43)] [[code](https://github.com/xxxy0523/SD-SAM)]
 
+- **KAN-AINet:** Watcharapong Timklaypachara, Monrada Chiewhawan, Abhiraj Pudhota, Stephanie Marie Aguilera, Sandeep Bodduluri, Titipat Achakulvisut.
+   "KAN-AINet: Kolmogorov-Arnold Network with Adaptive Illumination Modulation for Generalizable Polyp Segmentation." MICCAI (2026).
+  [[paper](https://link.springer.com/chapter/10.1007/978-3-032-38072-2_29)] [[code](https://github.com/biodatlab/kanainet)]
+
 - **DD-CMD:** Md Maklachur Rahman, Tracy Hammond.
    "Dual-Domain Cross-Modal Decoding for Clinical Text-Guided Medical Image Segmentation." MICCAI (2026).
   [[paper](https://arxiv.org/abs/2608.11335)] [[code](https://github.com/maklachur/DD-CMD)]
