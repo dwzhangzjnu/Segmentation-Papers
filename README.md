@@ -106,7 +106,7 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
   [[paper](https://arxiv.org/abs/2612.02457)] [[code](https://dyfffffer.github.io/mars/)]
 
 - **FoRIS:** Ming Hu, Jianfu Yin, Mingyu Dou, Miaomiao Zhang, Yao Wang, Cong Hu, Bingliang Hu, Quan Wang.
-   "FoRIS: Progressive Foreground Refinement for Training-Free In-Context Segmentation." arXiv (2026).
+   "FoRIS: Progressive Foreground Refinement for Training-Free In-Context Segmentation." ICLR (2027).
   [[paper](https://arxiv.org/abs/2609.03384)] [[code](https://github.com/Xi-Mu-Yu/FoRIS)]
 
 - **FlexICS:** Duc T. Nguyen, Tien-Dat Tran, Huy-Hieu Pham, Kok-Seng Wong.
@@ -242,6 +242,14 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **FER-Seg:** Shoulong Liu, Weiqing Min, Guorui Sheng, Shuqiang Jiang.
    "Functional Evidence Routing for Retrieval-Augmented Open-Vocabulary Segmentation." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.21705)] [[code](https://github.com/LTaiQin/FER-Seg)]
+
+- **Tarot-SAM3:** .
+   "Tarot-SAM3: Training-free SAM3 for Any Referring Expression Segmentation." ICLR (2027).
+  [[paper](https://openreview.net/forum?id=3vGg3lBGz0)] [[code]( )]
+
+- **OWL-Net:** .
+   "Open-Vocabulary Segmentation in the Dark." ICLR (2027).
+  [[paper](https://openreview.net/forum?id=RxznlxGg8J)] [[code]( )]
 
 - **DA-CoT:** Chanseul Cho, Jaesung Jun, Dongheon Lee, Youngmin Ro.
    "Attention Maps Know When to Think: Training-Free Difficulty-Aware Chain-of-Thought for Reasoning Segmentation." WACV (2027).
@@ -407,7 +415,7 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
   [[paper](https://arxiv.org/abs/2608.05627)] [[code](https://github.com/mzamini92/SCICLIP)]
 
 - **ActiveSAM:** Tran Dinh Tien, Zhiqiang Shen.
-   "ActiveSAM: Fast and Accurate Open-Vocabulary Semantic Segmentation with Frozen SAM 3." arXiv (2026).
+   "ActiveSAM: Fast and Accurate Open-Vocabulary Semantic Segmentation with Frozen SAM 3." ICLR (2027).
   [[paper](https://arxiv.org/abs/2606.16996)] [[code](https://github.com/VILA-Lab/ActiveSAM)]
 
 - **ROSE-SAM3:** Yanghui Song, Chengfu Yang, Yongpeng Wen, Zhanxuan Hu, Wei Lu, Qi Ming, Nanqing Liu, Heng-Chao Li.
@@ -723,6 +731,26 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 
 
 ### 2027
+
+- **TMR:** .
+   "Boosting MLLM-SAM2 Referring Video Object Segmentation via Temporal Memory Reading." ICLR (2027).
+  [[paper](https://openreview.net/forum?id=JL0wsKX7aw)] [[code]( )]
+
+- **DTP:** .
+   "Diagnosing Target Preservation for Reliable MLLM-Based Referring Video Object Segmentation." ICLR (2027).
+  [[paper](https://openreview.net/forum?id=wHXCRJMtNq)] [[code]( )]
+
+- **CER-RVS:** .
+   "CER-RVS: Contrastive Evidence Reflection for Agentic Referring Video Object Segmentation." ICLR (2027).
+  [[paper](https://openreview.net/forum?id=ZURr9DUuu3)] [[code]( )]
+
+- **CaReVOS:** .
+   "CaReVOS: Causal Reasoning Across Missing Events for Video Object Segmentation." ICLR (2027).
+  [[paper](https://openreview.net/forum?id=YtvWJGtGzI)] [[code]( )]
+
+- **MEMOIR:** .
+   "MEMOIR: Region-Level Graph Memory for Long-Term Video Object Segmentation." ICLR (2027).
+  [[paper](https://openreview.net/forum?id=9kGzeI4Wgn)] [[code]( )]
 
 - **MemCAM:** Andrea Marelli, Alessandro Ardenghi, Giacomo Boracchi, Luca Magri.
    "Unlocking Cross-Attention in Label-Scarce Regimes: A Weakly Supervised Approach for Video Semantic Segmentation." WACV (2027).
@@ -1457,6 +1485,20 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 
 [[Awesome List for Camouflaged Object Detection](https://github.com/GewelsJI/SINet-V2/blob/main/AWESOME_COD_LIST.md)]
 
+
+### 2027
+
+- **CamoWorld:** .
+   "CamoWorld: Towards Image World Modeling for Camouflaged Object Understanding." ICLR (2027).
+  [[paper](https://openreview.net/forum?id=BsS6OGsjc6)] [[code]( )]
+
+- **CCB:** .
+   "Cluster-Consensus Bayes for Open-Vocabulary Camouflaged Object Segmentation." ICLR (2027).
+  [[paper](https://openreview.net/forum?id=OngxuYvpoB)] [[code]( )]
+
+- **DMRNet:** .
+   "Discriminative Evidence Mining and Reconstruction for Efficient Camouflaged Object Detection." ICLR (2027).
+  [[paper](https://openreview.net/forum?id=zJMIAeQ4kT)] [[code]( )]
 
 
 ### 2026
