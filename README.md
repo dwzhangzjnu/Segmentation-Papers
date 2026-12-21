@@ -820,6 +820,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "POLAR: Polarized Text Differentials for Referring Video Object Segmentation." ACM MM (2026).
   [[paper](https://dl.acm.org/doi/10.1145/3767308.3834973)] [[code](https://github.com/Louis-zxLiu/POLAR)]
 
+- **OSBA:** Hao Fang; Runmin Cong; Baoyuan Wu; Sam Kwong.
+   "One Shot, One Kill: One-Shot Backdoor Attacks on Video Object Segmentation." TIFS (2026).
+  [[paper](https://ieeexplore.ieee.org/document/11844340)] [[code]( )]
+
 - **M2-SAM2:** Le Liang; Fu Rong; Fengyuan Liu; Lefei Zhang.
    "M2-SAM2: Rethinking SAM2 with Mamba-MoE for Referring Video Object Segmentation." TCSVT (2026).
   [[paper](https://ieeexplore.ieee.org/document/11595846)] [[code]( )]
@@ -890,6 +894,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **SaliLLM/FOCUS:** Wenzhuo Zhao, Xiuzhi Li, Zhongkuan Mao, Ronghao Xian, Yao Jiang, Zhao Gao, Keren Fu, Qijun Zhao, Jian Cheng.
    "Is It Time for the Renaissance of Salient Object Detection in the Era of MLLMs?." AAAI (2027).
   [[paper](https://arxiv.org/abs/2607.29222)] [[code](https://github.com/wz-zhao/MLLM-SOD)]
+
+- **ATR:** Kunpeng Wang, Shuo Zhang, Qiao Lin Ye.
+   "Seek Before Fusion: Adaptive Thermal Retrieval for Unaligned RGB-T Salient Object Detection." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.28143)] [[code](https://github.com/Angknpng/ATR)]
 
 - **FMINet:** Guanqun Ding, Ziyi Chen, Weide Liu, Yuming Fang, Zizhi Huang.
    "FMINet: Frequency decoupled cross-modal interaction network for RGB-D salient object detection." PR (2027).
@@ -1598,6 +1606,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **OVCIS:** Tuan-Anh Vu, Duc Thanh Nguyen, Qing Guo, Nhat Chung, Binh-Son Hua, Ivor W. Tsang, Sai-Kit Yeung.
    "Catch Me If You Can Describe Me: Open-Vocabulary Camouflaged Instance Segmentation with Diffusion." IJCV (2026).
   [[paper](https://arxiv.org/abs/2312.17505)] [[code]( )]
+
+- **ICL-COD:** Chunyuan Chen; Weiyun Liang; Ji Du; Jing Xu; Ping Li; Guiling Wang.
+   "Learn From Examples: In-Context Learning for Camouflaged Object Detection." TIP (2026).
+  [[paper](https://ieeexplore.ieee.org/document/11478656)] [[code](https://github.com/h0t-zer0/ICL-Camo)]
 
 - **FEPAS:** Hongyu Chen; Yuqing Huang; Shaoguang Huang; Hongyan Zhang.
    "Camouflaged Object Detection with Frequency-Aware Adaptation and Automatic Prompting for SAM." TMM (2026).
