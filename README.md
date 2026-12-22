@@ -29,6 +29,12 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 
 [[Awesome-Diffusion-Models](https://github.com/diff-usion/Awesome-Diffusion-Models)]
 
+### 2027
+
+- **AwSAM:** Deepank Kumar Singh, Anurag Nihal, Vedhus Hoskere.
+   "AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3." ICLR (2027). [[paper](https://arxiv.org/abs/2612.33114)] 
+
+
 ### 2026
 
 - **FLIP:** Manuel Traub, Martin V. Butz.
@@ -370,6 +376,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "Fuse to Recognize the Unseen: Class-Relative Infrared-Visible Fusion for Open-Vocabulary Semantic Segmentation." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.24316)] [[code]( )]
 
+- **UOVSAM:** Heyu Sun, Hao Zhu, Xinyuan Liu, Wei Zhang, Wenbin Liao, Feng Dai.
+   "Unifying Training-Free Underwater Open-Vocabulary Segmentation with SAM3." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.34499)] [[code](https://github.com/1upsteam1/UOVSAM)]
+
 - **SPiXSeg:** Piyush Tiwary, Sohini Dutta, Prathosh A.P.
    "SPiXSeg: Rethinking MLLM-based Image Segmentation as Superpixel Classification." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.33842)] [[code]( )]
@@ -487,6 +497,13 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 
   
 ## General Segmentation
+
+
+### 2027
+
+- **SAM3-HFTR:** Boyang Hou, Yubin Gu, Wenting Luo, Yijuan Ye, Yuan Meng, Jiayi Ji, Xiaoshuai Sun.
+   "Breaking the High-Frequency Transmission Bottleneck of SAM3 for Complex Scene Segmentation." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.33088)] [[code](https://github.com/hby123123/SAM3-HFTR)]
 
 
 ### 2026
@@ -848,6 +865,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "ReSight: Agentic Tracking for Referring Video Object Segmentation." arXiv (2026).
   [[paper](https://arxiv.org/abs/2612.25148)] [[code]( )]
 
+- **UAV-RVOS:** Kai Ye, Guangyue Meng, Jianghang Lin, Jiayi Ji, Pingyang Dai, Liujuan Cao.
+   "UAV-RVOS: A Benchmark and Representation-Centric Adaptation for Online Aerial Referring Video Object Segmentation." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.31850)] [[code]( )]
+
 - **SGG:** Fu Rong, Fengyuan Liu, Meng Lan, Cong Yang, Qian Zhang, Lefei Zhang.
    "SGG: Semantically Grounded Generation for Referring Video Object Segmentation." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.40670)] [[code]( )]
@@ -1037,7 +1058,11 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **LiTR-2654/AFCRNet:** Chang Xu; Qingwu Li; Shukai Zhao; Hao Li.
    "Asymmetric Feature Consistency Reinforcement Network for Visual-Depth-Thermal Salient Object Detection and a New Benchmark." TIP (2026).
   [[paper](https://ieeexplore.ieee.org/document/11515002)] [[code](https://github.com/215HH/LiTR-2654)]
-  
+
+- **OV-USIS:** Zhiyuan Li; Hua Li; Chongyi Li; He Tang; Sam Kwong; Runmin Cong.
+   "Beyond Known Categories: Exploring Open-Vocabulary Salient Instance Segmentation for Underwater Scenes." TIP (2026).
+  [[paper](https://ieeexplore.ieee.org/document/11844473)] [[code](https://github.com/Linzy0227/OV-USIS)]
+
 - **SAM2-RS:** Jing Sun; Siyu Liang; Yu Zhao.
    "Unleashing the Potential of Segment Anything Model 2 for Efficient ORSI Salient Object Detection." TGRS (2026).
   [[paper](https://ieeexplore.ieee.org/document/11503468)] [[code](https://github.com/wellMachine/SAM2-RS/)]
