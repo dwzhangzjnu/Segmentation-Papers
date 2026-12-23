@@ -249,6 +249,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "Functional Evidence Routing for Retrieval-Augmented Open-Vocabulary Segmentation." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.21705)] [[code](https://github.com/LTaiQin/FER-Seg)]
 
+- **DRA:** Jianhua Yang, Puze Wang, Junhui Yin, Muyi Sun, Man Zhang, Shengfeng He, Xinyu Zhang.
+   "Distributional Residual Adaptation for Open-Vocabulary Segmentation." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.36204)] [[code](https://github.com/skywalker11111/DRA)]
+
 - **Tarot-SAM3:** .
    "Tarot-SAM3: Training-free SAM3 for Any Referring Expression Segmentation." ICLR (2027).
   [[paper](https://openreview.net/forum?id=3vGg3lBGz0)] [[code]( )]
@@ -504,6 +508,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **SAM3-HFTR:** Boyang Hou, Yubin Gu, Wenting Luo, Yijuan Ye, Yuan Meng, Jiayi Ji, Xiaoshuai Sun.
    "Breaking the High-Frequency Transmission Bottleneck of SAM3 for Complex Scene Segmentation." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.33088)] [[code](https://github.com/hby123123/SAM3-HFTR)]
+
+- **CMM-Adapter:** Jinpeng Chen, Lingfeng Wang, Weiqing Min, Yaohui Zhu, Shuqiang Jiang.
+   "CMM-Adapter: Cross-Modal Mixture of Adapters for RGB-X Semantic Segmentation." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.36613)] [[code](https://github.com/buctz/CMM-Adapter)]
 
 
 ### 2026
@@ -808,6 +816,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **CLEAR:** Tianlu Zhang, Guiguang Ding, Jungong Han.
    "Beyond [SEG] Tokens: Training-Free Video Reasoning Segmentation via Counterfactual Inference and Contrastive Concept." NeurIPS (2026).
   [[paper](https://openreview.net/forum?id=COCvlkVmrv)]  
+
+- **STVG-R1:** Xiaowen Zhang, Zhi Gao, Licheng Jiao, Lingling Li, Qing Li.
+   "STVG-R1: Incentivizing Instance-Level Reasoning and Grounding in Videos via Reinforcement Learning." ICLR (2026).
+  [[paper](https://arxiv.org/abs/2602.11730)] [[code](https://stvg-r1.github.io/)]
 
 - **FaVOS:** Jihwan Hong, Woohyeon Park, Jaeik Kim, Jaeyoung Do.
    "When Predicting Nothing Beats SAM 3: Revisiting Evaluation in Video Object Segmentation." NeurIPS E&D (2026).
@@ -1505,7 +1517,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **MaD:** Mengke Song; Wenfeng Song; Guowei Yang; Chenglizhao Chen. 
    "Improving RGB-D Salient Object Detection via Modality-Aware Decoder." TIP (2022).
   [[paper](https://ieeexplore.ieee.org/document/9894275)] [[code](https://github.com/MengkeSong/MaD)]
-  
+
+- **SwinNet:** Zhengyi Liu, Yacheng Tan, Qian He, Yun Xiao. 
+   "SwinNet: Swin Transformer drives edge-aware RGB-D and RGB-T salient object detection." TCSVT (2021).
+  [[paper](https://arxiv.org/abs/2204.05585)] [[code](https://github.com/liuzywen/SwinNet)]
 
 
 ## Camouflaged Object Detection
@@ -2255,6 +2270,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **MedSegAgent:** Ziyan Huang; Haoyu Wang; Jin Ye; Yuanfeng Ji; Xiaowei Hu; Lihao Liu.
    "MedSegAgent: A Universal and Scalable Multi-Agent System for Instructive Medical Image Segmentation." JBHI (2026).
   [[paper](https://ieeexplore.ieee.org/document/11455620)] [[code](https://github.com/uni-medical/MedSegAgent)]
+
+- **MMPS-TTA:** Zhengyi Liu, Junnan Zhou, Zhiqiu Yu, Xianyong Fang, Zhengzheng Tu, Linbo Wang.
+   "MMPS-TTA: Test-Time Adaptation for Multimodal Polyp Segmentation." JBHI (2026).
+  [[paper](https://arxiv.org/abs/2612.36867)] [[code](https://github.com/liuzywen/MMPS-TTA)]
 
 - **SemiSAM-O1:** Yichi Zhang, Le Xue, Bichun Xu, Judong Luo, Zhigang Wu, Yu Fu, Zixin Hu, Yuan Cheng, Yuan Qi.
    "SemiSAM-O1: Pushing the Boundary of Annotation-Efficient Medical Image Segmentation with Generalist Knowledge Fusion." MedIA (2026).
