@@ -384,6 +384,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "Unifying Training-Free Underwater Open-Vocabulary Segmentation with SAM3." arXiv (2026).
   [[paper](https://arxiv.org/abs/2612.34499)] [[code](https://github.com/1upsteam1/UOVSAM)]
 
+- **TailorSeg:** Sicen Guo, Kuan-Hsun Chen, Ruiheng Wang, Jiahang Li, Yukki Hong, Xiaoyu Tang, Wei Ye, Hanli Wang, Rui Fan.
+   "TailorSeg: Frequency, Scale, and Geometry Calibration for Open-Vocabulary Segmentation." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.38521)] [[code]( )]
+
 - **SPiXSeg:** Piyush Tiwary, Sohini Dutta, Prathosh A.P.
    "SPiXSeg: Rethinking MLLM-based Image Segmentation as Superpixel Classification." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.33842)] [[code]( )]
@@ -1651,6 +1655,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "Learn From Examples: In-Context Learning for Camouflaged Object Detection." TIP (2026).
   [[paper](https://ieeexplore.ieee.org/document/11478656)] [[code](https://github.com/h0t-zer0/ICL-Camo)]
 
+- **RA-COD:** Ji Du; Jiesheng Wu; Desheng Kong; Fangwei Hao; Jing Xu; Ping Li.
+   "RA-COD: Retrieval-Augmented Camouflaged Object Detection." TIP (2026).
+  [[paper](https://ieeexplore.ieee.org/document/11520593)] [[code](https://github.com/xiaohainku/RA-COD)]
+
 - **FEPAS:** Hongyu Chen; Yuqing Huang; Shaoguang Huang; Hongyan Zhang.
    "Camouflaged Object Detection with Frequency-Aware Adaptation and Automatic Prompting for SAM." TMM (2026).
   [[paper](https://ieeexplore.ieee.org/document/11744493)] [[code]( )]
@@ -1730,6 +1738,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **MSFormer:** Avi Gupta, Trasha Gupta.
    "Seeing the Unseen: Camouflaged Object Detection Beyond the Visible Spectrum." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2608.30355)] [[code](https://github.com/avigupta2798/MSFormer)]
+
+- **Ref-VCOD:** Xin Zhang, Keren Fu, Qijun Zhao.
+   "Reference-guided Video Camouflaged Object Detection." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.40792)] [[code](https://github.com/zhangxin06/RefVCOD)]
 
 - **Phantom-Insight:** Hua Zhang, Changjiang Luo.
    "Phantom-Insight: Adaptive Multi-cue Fusion for Video Camouflaged Object Detection with Multimodal LLM." ArXiv (2026).
