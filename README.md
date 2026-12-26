@@ -1082,7 +1082,11 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **SAM2-RS:** Jing Sun; Siyu Liang; Yu Zhao.
    "Unleashing the Potential of Segment Anything Model 2 for Efficient ORSI Salient Object Detection." TGRS (2026).
   [[paper](https://ieeexplore.ieee.org/document/11503468)] [[code](https://github.com/wellMachine/SAM2-RS/)]
-  
+
+- **CLNet:** Mengyin Wang; Gaojie Xing; Junyu Ba; Bo Wang; Fasheng Wang; Fuming Sun.
+   "Harnessing the Power of SAM2 for Weakly Supervised Salient Object Detection in Optical Remote Sensing Images." TGRS (2026).
+  [[paper](https://ieeexplore.ieee.org/document/11854584)] [[code](https://github.com/xingggao/CLNet)]
+
 - **SHP-SAM:**  Fen Xiao; Ruozhuo Huang; Zhenwei Wu; Xieping Gao. 
    "Scribble-guided Hierarchical Prompt for SAM-Based Weakly Supervised Salient Object Detection." TCSVT (2026).
   [[paper](https://ieeexplore.ieee.org/document/11479339)] [[code](https://github.com/XTU-ICIPL/SHP-SAM)]
@@ -1658,6 +1662,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **RA-COD:** Ji Du; Jiesheng Wu; Desheng Kong; Fangwei Hao; Jing Xu; Ping Li.
    "RA-COD: Retrieval-Augmented Camouflaged Object Detection." TIP (2026).
   [[paper](https://ieeexplore.ieee.org/document/11520593)] [[code](https://github.com/xiaohainku/RA-COD)]
+
+- **SPEGNet:** Baber Jan; Saeed Anwar; Aiman H. El-Maleh; Abdul Jabbar Siddiqui; Abdul Bais.
+   "SPEGNet: Synergistic Perception-Guided Network for Camouflaged Object Detection." TIP (2026).
+  [[paper](https://ieeexplore.ieee.org/document/11646885)] [[code](https://github.com/Baber-Jan/SPEGNet)]
 
 - **FEPAS:** Hongyu Chen; Yuqing Huang; Shaoguang Huang; Hongyan Zhang.
    "Camouflaged Object Detection with Frequency-Aware Adaptation and Automatic Prompting for SAM." TMM (2026).
