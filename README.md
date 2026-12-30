@@ -396,6 +396,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "DSRS: Teaching MLLMs to Perceive, Reason, and Segment in Complex Driving Scenes." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.06160)] [[code]( )]
 
+- **SCoSeg:** Linnan Zhao, Xu Liu, Lingling Li, Licheng Jiao, Fang Liu, Wenping Ma.
+   "SCoSeg: What-Where Specialization with Semantic Conditioning for Reasoning Segmentation." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2609.08867)] [[code]( )]
+
 - **DTFormer:** Ziang Wei, Yinlong Liu, Yan Xia, Alois Knoll, Hu Cao.
    "DTFormer: Text-Guided Semantic Alignment for RGB-D Segmentation." arXiv (2026).
   [[paper](https://arxiv.org/abs/2610.07014)] [[code]( )]
@@ -750,7 +754,11 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **UJSCOD:** Aixuan Li, Jing Zhang, Yunqiu Lv, Tong Zhang, Yiran Zhong, Mingyi He, Yuchao Dai.
    "Joint Salient Object Detection and Camouflaged Object Detection via Uncertainty-aware Learning." arXiv (2023).
   [[paper](https://arxiv.org/abs/2307.04651)] [[cvpr21](https://openaccess.thecvf.com/content/CVPR2021/papers/Li_Uncertainty-Aware_Joint_Salient_Object_and_Camouflaged_Object_Detection_CVPR_2021_paper.pdf)] [[project](https://npucvr.github.io/UJSCOD/)] [[code](https://github.com/baneitixiaomai/joint_sod_cod)]
-  
+
+- **CMX:** Jiaming Zhang, Huayao Liu, Kailun Yang, Xinxin Hu, Ruiping Liu, Rainer Stiefelhagen.
+   "CMX: Cross-Modal Fusion for RGB-X Semantic Segmentation with Transformers." TITS (2023).
+  [[paper](https://arxiv.org/abs/2203.04838)] [[code](https://github.com/huaaaliu/RGBX_Semantic_Segmentation)]
+
 
   
 ## Video Object Segmentation
