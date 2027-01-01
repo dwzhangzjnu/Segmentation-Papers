@@ -336,6 +336,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
    "CROSS: Cascaded Distillation and Dual-Constraint Grounding for Remote Sensing Referring Segmentation." ECCV (2026).
   [[paper](https://arxiv.org/abs/2608.03147)] [[code](https://clarence-cv.github.io/CROSS/)]
 
+- **WeatherReasonSeg:** Wanjun Du, Zifeng Yuan, Tingting Chen, Fucai Ke, Beibei Lin, Shunli Zhang.
+   "WeatherReasonSeg: A Benchmark for Weather-Aware Reasoning Segmentation in Visual Language Models." ECCV (2026).
+  [[paper](https://arxiv.org/abs/2603.17680)] [[code](https://github.com/dudu-147369/WeatherReasonSeg)]
+
 - **HPI:** Xin Kun Lin, Ruoyu Guo, Jiaqi Guo, Maurice Pagnucco, Yang Song.
    "Hierarchical Prompt Injector for Domain Generalization Segmentation." ECCV (2026).
   [[paper](https://arxiv.org/abs/2609.05864)] [[code](https://github.com/MosukFate/HPI)]
@@ -768,6 +772,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 
 
 ### 2027
+
+- **MOSEv2:** Henghui Ding, Kaining Ying, Chang Liu, Shuting He, Xudong Jiang, Yu-Gang Jiang, Philip H.S. Torr, Song Bai.
+   "MOSEv2: A More Challenging Dataset for Video Object Segmentation in Complex Scenes." TPAMI (2027).
+  [[paper](https://arxiv.org/abs/2508.05630)] [[code](https://github.com/henghuiding/MOSE-api)]
 
 - **TMR:** .
    "Boosting MLLM-SAM2 Referring Video Object Segmentation via Temporal Memory Reading." ICLR (2027).
@@ -1563,6 +1571,10 @@ If you have any suggestions,  please feel free to contact me. Keep updating....ð
 - **DMRNet:** .
    "Discriminative Evidence Mining and Reconstruction for Efficient Camouflaged Object Detection." ICLR (2027).
   [[paper](https://openreview.net/forum?id=zJMIAeQ4kT)] [[code]( )]
+
+- **UMBD:** Yuqi Shen, Fengyang Xiao, Sujie Hu, Youwei Pang, Chengyu Fang, Xiu Li, Chunming He.
+   "Uncertainty-Masked Bernoulli Diffusion for Camouflaged Object Detection Refinement." WACV (2027).
+  [[paper](https://arxiv.org/abs/2506.10712)] [[code](https://github.com/EricShenYuQi/UMBD)]
 
 
 ### 2026
